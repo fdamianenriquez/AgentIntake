@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.0.5] — 2026-12-12
+
+### Changed
+
+- The package's homepage is now <https://agentintake.dev>, and the README links to the website and documentation there.
+- Dependency updates: `ai` 7.1.4, `@ai-sdk/anthropic` 4.0.119, `@ai-sdk/google` 4.0.137, `@ai-sdk/openai` 4.0.133, `@vitejs/plugin-react` 6.3.1, `js-yaml` 5.6.0 and `vite` 8.4.2, plus updates to the development tooling (jest-dom 8, ESLint, Vitest, Prettier, Testing Library user-event) and to the GitHub Actions used by the workflows.
+
 ## [1.0.4] — 2026-11-21
 
 ### Changed
@@ -68,6 +75,10 @@ First public release: an OpenAPI spec becomes a multi-step form wizard whose fie
 - Log lines never contain guidance text, prompts, submitted data, field values or provider error text.
 - Sessions expire after 2 hours idle and are capped at 10,000.
 
-[Unreleased]: https://github.com/fdamianenriquez/AgentIntake/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/fdamianenriquez/AgentIntake/compare/v1.0.5...HEAD
+[1.0.5]: https://github.com/fdamianenriquez/AgentIntake/releases/tag/v1.0.5
+[1.0.4]: https://github.com/fdamianenriquez/AgentIntake/releases/tag/v1.0.4
+[1.0.3]: https://github.com/fdamianenriquez/AgentIntake/releases/tag/v1.0.3
+[1.0.2]: https://github.com/fdamianenriquez/AgentIntake/releases/tag/v1.0.2
 [1.0.1]: https://github.com/fdamianenriquez/AgentIntake/releases/tag/v1.0.1
 [1.0.0]: https://github.com/fdamianenriquez/AgentIntake/releases/tag/v1.0.0
