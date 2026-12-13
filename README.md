@@ -6,6 +6,8 @@
 
 **Turn an OpenAPI spec into a single, AI-orchestrated, multi-step form wizard.**
 
+**[Website](https://agentintake.dev)** · **[Documentation](https://agentintake.dev/docs/introduction/)** · **[Quickstart](https://agentintake.dev/docs/quickstart/)** · **[Examples](https://agentintake.dev/docs/examples/)**
+
 AgentIntake reads your OpenAPI spec to build a base schema (which endpoints, which fields, what's required), then adapts that wizard at runtime: which fields are relevant to show on each step given what the user has already answered, and whether a submitted value is actually plausible. The person filling it out always sees and edits **real form controls, one step per endpoint** — never a chat window.
 
 ```mermaid
